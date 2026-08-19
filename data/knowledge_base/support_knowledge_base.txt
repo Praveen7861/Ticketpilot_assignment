@@ -1,0 +1,37 @@
+TICKETPILOT SUPPORT KNOWLEDGE BASE
+REFUND POLICY
+•	Customers can request a refund within 7 days of purchase.
+•	Refund requests must include the order number.
+•	Approved refunds are processed within 5 business days.
+•	Refunds will be credited to the original payment method only.
+•	Partial refunds may apply if the product/ticket is partially used.
+CANCELLATION POLICY
+•	Customers can cancel an order within 24 hours of placing the order.
+•	After 24 hours, cancellation requests may not be accepted.
+•	Cancellation fee (if any) will be communicated at the time of cancellation.
+•	Cancelled orders will follow the standard refund timeline (5 business days).
+SHIPPING POLICY
+•	Standard shipping usually takes 3 to 5 business days.
+•	Express shipping usually takes 1 to 2 business days.
+•	Shipping charges vary based on location and delivery speed.
+•	Tracking details will be sent via email/SMS once the order is dispatched.
+•	Delays due to weather, holidays, or courier issues will be communicated proactively.
+PAYMENT POLICY (new section)
+•	Accepted payment methods: Credit/Debit cards, UPI, Net Banking, Wallets.
+•	All transactions are secured with encryption (PCI-DSS compliant).
+•	Failed payments will auto-refund within 2-3 business days if amount was deducted.
+ORDER MODIFICATION POLICY (new section)
+•	Order details (address, quantity) can be modified within 12 hours of placing the order.
+•	Modifications after dispatch are not possible; cancellation + reorder required.
+ESCALATION POLICY (new section)
+•	If unresolved within 48 hours, customers can request escalation to a senior support agent.
+•	Escalated tickets are prioritized and typically resolved within 24 hours.
+SUPPORT HOURS
+•	Customer support is available Monday to Friday, 9 AM to 6 PM.
+•	Emergency/urgent issues (payment failures, security concerns) are handled 24/7 via email.
+•	Average response time: within 4 business hours.
+CONTACT CHANNELS (new section)
+•	Email: praveenpkp666@.com
+•	Live Chat: Available on website during support hours
+•	Phone: Toll-free number for urgent queries
+
